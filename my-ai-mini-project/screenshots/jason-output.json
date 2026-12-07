@@ -1,0 +1,120 @@
+{
+    "course": "Python",
+    "overall_summary": "Students appreciate clear explanations, well\u2011organized materials, and relevant assignments, but many feel the course lacks sufficient practical time, detailed explanations, and additional examples.",
+    "classifications": [
+        {
+            "response_id": "FB010",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB012",
+            "theme": "Clarity"
+        },
+        {
+            "response_id": "FB032",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB033",
+            "theme": "Other"
+        },
+        {
+            "response_id": "FB041",
+            "theme": "Assessment"
+        },
+        {
+            "response_id": "FB042",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB047",
+            "theme": "Clarity"
+        },
+        {
+            "response_id": "FB052",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB057",
+            "theme": "Examples"
+        },
+        {
+            "response_id": "FB058",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB065",
+            "theme": "Other"
+        },
+        {
+            "response_id": "FB074",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB075",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB077",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB079",
+            "theme": "Assessment"
+        },
+        {
+            "response_id": "FB089",
+            "theme": "Pace"
+        },
+        {
+            "response_id": "FB090",
+            "theme": "Examples"
+        },
+        {
+            "response_id": "FB092",
+            "theme": "Clarity"
+        },
+        {
+            "response_id": "FB093",
+            "theme": "Pace"
+        }
+    ],
+    "strengths": [
+        {
+            "response_id": "FB012",
+            "point": "Clear explanations with practical examples",
+            "quote": "The faculty explains concepts clearly with practical examples."
+        },
+        {
+            "response_id": "FB057",
+            "point": "Effective practical sessions",
+            "quote": "The practical sessions helped me understand the subject."
+        },
+        {
+            "response_id": "FB079",
+            "point": "Relevant assignments",
+            "quote": "The assignments are relevant to the subject."
+        }
+    ],
+    "issues": [
+        {
+            "response_id": "FB010",
+            "point": "Insufficient time for practical sessions",
+            "quote": "There is not enough time for practical sessions."
+        },
+        {
+            "response_id": "FB047",
+            "point": "Concepts need more detailed explanations",
+            "quote": "The concepts need more detailed explanations."
+        },
+        {
+            "response_id": "FB090",
+            "point": "Need more practical examples",
+            "quote": "More practical examples are needed."
+        }
+    ],
+    "action_points": [
+        "Allocate additional time for practical sessions in the syllabus to ensure students can apply concepts hands\u2011on.",
+        "Incorporate more detailed explanations and additional practical examples into lectures to enhance clarity."
+    ]
+}
