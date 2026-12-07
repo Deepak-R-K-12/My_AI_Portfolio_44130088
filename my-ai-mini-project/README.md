@@ -150,3 +150,4 @@ It helps educational institutions understand student opinions, identify areas fo
 ## 12. Project Repository
 
 GitHub: https://github.com/Deepak-R-K-12/AI
+https://myaiportfolio44130088-ldiwxscuqn5nr3qqxrqq9t.streamlit.app/
