@@ -2,6 +2,7 @@
 
 **Name:** Deepak R K
 **Course:** AI / Generative AI Training Program
+**Project:** AI-Based Course Feedback Summarizer
 **GitHub:** https://github.com/Deepak-R-K-12/AI
 **Live app:** https://myaiportfolio44130088-ldiwxscuqn5nr3qqxrqq9t.streamlit.app/
 
